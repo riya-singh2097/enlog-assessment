@@ -1,6 +1,7 @@
 # Todo App
-
 A simple Todo App built using HTML, CSS, and JavaScript.
+##Live Demo
+[View Project](https://riya-singh2097.github.io/enlog-assessment/)
 
 Users can:
 - Add tasks
